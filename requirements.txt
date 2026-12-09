@@ -1,0 +1,5 @@
+# Core app and offline regression / preference studies
+openai>=1.68,<3
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+# GPU training: see requirements-v43.txt and requirements-v44.txt separately.

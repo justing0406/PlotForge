@@ -1,0 +1,152 @@
+[
+  {
+    "id": "eval-01",
+    "genre": "psychological horror",
+    "brief": "An unsettling short film about a familiar relationship becoming impossible to understand. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-02",
+    "genre": "psychological horror",
+    "brief": "A horror short built around an ordinary social occasion. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-03",
+    "genre": "psychological horror",
+    "brief": "A disturbing short film in which an everyday choice has an unforeseen consequence. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-04",
+    "genre": "psychological horror",
+    "brief": "A psychological horror film with a very small cast and no required supernatural element. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-05",
+    "genre": "psychological horror",
+    "brief": "A horror short that relies primarily on observable behavior rather than explanations. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-06",
+    "genre": "psychological thriller",
+    "brief": "A contained thriller about two people who disagree about what they witnessed. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-07",
+    "genre": "psychological thriller",
+    "brief": "A thriller in which a seemingly minor obligation becomes increasingly consequential. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-08",
+    "genre": "psychological thriller",
+    "brief": "A suspenseful short about a person trying to make a difficult decision in public. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-09",
+    "genre": "psychological thriller",
+    "brief": "A thriller about conflicting loyalties without a required crime or conspiracy. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-10",
+    "genre": "psychological thriller",
+    "brief": "A suspenseful film in which incomplete information shapes a relationship. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-11",
+    "genre": "dark comedy",
+    "brief": "A dark comedy about an act of generosity that goes unexpectedly wrong. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-12",
+    "genre": "dark comedy",
+    "brief": "A dark comedy set during a routine family gathering. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-13",
+    "genre": "dark comedy",
+    "brief": "An absurdly funny short about people trying to avoid embarrassment. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-14",
+    "genre": "dark comedy",
+    "brief": "A dark comedy about an ordinary disagreement that acquires disproportionate importance. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-15",
+    "genre": "dark comedy",
+    "brief": "A dark comedy with a small cast and a concrete practical objective. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-16",
+    "genre": "absurdism",
+    "brief": "An absurdist short in which familiar social conventions acquire unexpected consequences. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-17",
+    "genre": "absurdism",
+    "brief": "An absurdist film about two strangers whose goals are incompatible. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-18",
+    "genre": "absurdism",
+    "brief": "An absurdist short that makes a mundane situation compelling without magical objects. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-19",
+    "genre": "absurdism",
+    "brief": "A surreal social comedy in which nobody openly acknowledges the central absurdity. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-20",
+    "genre": "absurdism",
+    "brief": "An absurdist film centered on a single ordinary decision. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-21",
+    "genre": "science fiction",
+    "brief": "A contained science fiction short exploring a change in everyday life. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-22",
+    "genre": "science fiction",
+    "brief": "A speculative film about incompatible uses of an extraordinary opportunity. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-23",
+    "genre": "science fiction",
+    "brief": "A science fiction short driven by interpersonal conflict rather than a mystery. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-24",
+    "genre": "science fiction",
+    "brief": "A speculative short exploring unintended consequences of a simple change to reality. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-25",
+    "genre": "science fiction",
+    "brief": "A science fiction film with an unusual situation that can be understood visually. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-26",
+    "genre": "drama",
+    "brief": "A short drama about an unexpected encounter between two people. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-27",
+    "genre": "drama",
+    "brief": "A drama in which a practical decision reveals conflicting values. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-28",
+    "genre": "drama",
+    "brief": "A contained drama about a person whose ordinary goal conflicts with someone else’s. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-29",
+    "genre": "drama",
+    "brief": "A short drama that communicates its central conflict without explanatory dialogue. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  },
+  {
+    "id": "eval-30",
+    "genre": "drama",
+    "brief": "A drama about the consequences of an apparently insignificant misunderstanding. Generate one genuinely original broad film idea in natural language, without a developed ending."
+  }
+]

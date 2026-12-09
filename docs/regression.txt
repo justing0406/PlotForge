@@ -1,0 +1,486 @@
+..............B x completed
+C x completed
+D x completed
+.B x incomplete
+C x incomplete
+D x incomplete
+..B x completed
+C x completed
+D x completed
+.Unambiguous title/year matches: 8. Aggregating ratings...
+Aggregating exact genre tags...
+.Unambiguous title/year matches: 8. Aggregating ratings...
+Aggregating exact genre tags...
+.Unambiguous title/year matches: 8. Aggregating ratings...
+Aggregating exact genre tags...
+.Unambiguous title/year matches: 8. Aggregating ratings...
+Aggregating exact genre tags...
+.Unambiguous title/year matches: 8. Aggregating ratings...
+Aggregating exact genre tags...
+..1/1 2: complete
+2/2 1: complete
+........1/1 1: failed
+...1/2 1: complete
+2/2 2: complete
+.....1 / 4 base completed
+2 / 4 counterfactual completed
+3 / 4 context completed
+4 / 4 examples completed
+.1 / 4 counterfactual completed
+2 / 4 context completed
+3 / 4 examples completed
+.....1 / 4 base completed
+2 / 4 counterfactual completed
+3 / 4 context completed
+4 / 4 examples completed
+...........Request 1/6: BASELINE
+Request 2/6: BRAINSTORM
+Request 3/6: SELECT
+Request 4/6: REIMAGINE
+Request 5/6: FILL GAPS
+Request 5/6: FILL GAPS
+Request 6/6: DIRECTOR
+..Request 1/30: BASELINE
+Request 2/30: BRAINSTORM
+Request 3/30: SELECT
+Request 4/30: REIMAGINE
+Request 5/30: FILL GAPS
+Request 6/30: DIRECTOR
+Request 7/30: SPECIALIST
+Request 8/30: REVISE
+Request 9/30: COMPARE
+Request 10/30: COMPARE
+Request 11/30: DIRECTOR
+Request 12/30: REVISE
+Request 13/30: CONTROL CRITIQUE
+Request 14/30: CONTROL REWRITE
+..Request 1/30: BASELINE
+Request 2/30: BRAINSTORM
+Request 3/30: SELECT
+Request 4/30: REIMAGINE
+Request 5/30: FILL GAPS
+Request 6/30: DIRECTOR
+Request 7/30: SPECIALIST
+Request 7/30: SPECIALIST
+Request 8/30: REVISE
+Request 9/30: COMPARE
+Request 10/30: COMPARE
+Request 11/30: DIRECTOR
+Request 12/30: REVISE
+Request 13/30: CONTROL CRITIQUE
+Request 14/30: CONTROL REWRITE
+.Request 1/30: BASELINE
+Request 2/30: BRAINSTORM
+Request 3/30: SELECT
+Request 4/30: REIMAGINE
+Request 5/30: FILL GAPS
+Request 6/30: DIRECTOR
+Request 7/30: SPECIALIST
+Request 8/30: REVISE
+Request 9/30: COMPARE
+Request 10/30: COMPARE
+Request 11/30: DIRECTOR
+Request 12/30: REVISE
+Request 13/30: CONTROL CRITIQUE
+Request 14/30: CONTROL REWRITE
+.............1/16 b1 full completed
+2/16 b1 mini completed
+3/16 b1 full completed
+4/16 b1 full completed
+5/16 b1 full completed
+6/16 b1 mini completed
+7/16 b1 mini completed
+8/16 b1 mini completed
+9/16 b2 full completed
+10/16 b2 full completed
+11/16 b2 mini completed
+12/16 b2 full completed
+13/16 b2 full completed
+14/16 b2 mini completed
+15/16 b2 mini completed
+16/16 b2 mini completed
+b1: critic completed
+b1: embedding completed
+b2: critic completed
+b2: embedding completed
+..1/16 b1 full completed
+2/16 b1 mini completed
+3/16 b1 full completed
+4/16 b1 full completed
+5/16 b1 full completed
+6/16 b1 mini completed
+7/16 b1 mini completed
+8/16 b1 mini completed
+9/16 b2 full completed
+10/16 b2 full completed
+11/16 b2 mini completed
+12/16 b2 full completed
+13/16 b2 full completed
+14/16 b2 mini completed
+15/16 b2 mini completed
+16/16 b2 mini completed
+proposal completed
+draft completed
+critique completed
+.1/16 b1 full incomplete
+2/16 b1 mini incomplete
+3/16 b1 full incomplete
+4/16 b1 full incomplete
+5/16 b1 full incomplete
+6/16 b1 mini incomplete
+7/16 b1 mini incomplete
+8/16 b1 mini incomplete
+9/16 b2 full incomplete
+10/16 b2 full incomplete
+11/16 b2 mini incomplete
+12/16 b2 full incomplete
+13/16 b2 full incomplete
+14/16 b2 mini incomplete
+15/16 b2 mini incomplete
+16/16 b2 mini incomplete
+.1/16 b1 full completed
+2/16 b1 mini completed
+3/16 b1 full completed
+4/16 b1 full completed
+5/16 b1 full completed
+6/16 b1 mini completed
+7/16 b1 mini completed
+8/16 b1 mini completed
+9/16 b2 full completed
+10/16 b2 full completed
+11/16 b2 mini completed
+12/16 b2 full completed
+13/16 b2 full completed
+14/16 b2 mini completed
+15/16 b2 mini completed
+16/16 b2 mini completed
+b1: critic completed
+b1: embedding completed
+b1: legacy_proxy completed
+b1: legacy_scores completed
+b1: legacy_embedding completed
+b2: critic completed
+b2: embedding completed
+b2: legacy_proxy completed
+b2: legacy_scores completed
+b2: legacy_embedding completed
+.1/16 b1 full completed
+2/16 b1 mini completed
+3/16 b1 full completed
+4/16 b1 full completed
+5/16 b1 full completed
+6/16 b1 mini completed
+7/16 b1 mini completed
+8/16 b1 mini completed
+9/16 b2 full completed
+10/16 b2 full completed
+11/16 b2 mini completed
+12/16 b2 full completed
+13/16 b2 full completed
+14/16 b2 mini completed
+15/16 b2 mini completed
+16/16 b2 mini completed
+b1: embedding completed
+b2: embedding completed
+.1/16 b1 full completed
+2/16 b1 mini completed
+3/16 b1 full completed
+4/16 b1 full completed
+5/16 b1 full completed
+6/16 b1 mini completed
+7/16 b1 mini completed
+8/16 b1 mini completed
+9/16 b2 full completed
+10/16 b2 full completed
+11/16 b2 mini completed
+12/16 b2 full completed
+13/16 b2 full completed
+14/16 b2 mini completed
+15/16 b2 mini completed
+16/16 b2 mini completed
+....1/16 b1 full completed
+2/16 b1 mini completed
+3/16 b1 full completed
+4/16 b1 full completed
+5/16 b1 full completed
+6/16 b1 mini completed
+7/16 b1 mini completed
+8/16 b1 mini completed
+9/16 b2 full completed
+10/16 b2 full completed
+11/16 b2 mini completed
+12/16 b2 full completed
+13/16 b2 full completed
+14/16 b2 mini completed
+15/16 b2 mini completed
+16/16 b2 mini completed
+.1/16 b1 full completed
+2/16 b1 mini completed
+3/16 b1 full completed
+4/16 b1 full completed
+5/16 b1 full completed
+6/16 b1 mini completed
+7/16 b1 mini completed
+8/16 b1 mini completed
+9/16 b2 full completed
+10/16 b2 full completed
+11/16 b2 mini completed
+12/16 b2 full completed
+13/16 b2 full completed
+14/16 b2 mini completed
+15/16 b2 mini completed
+16/16 b2 mini completed
+b1: critic completed
+b1: embedding completed
+b2: critic completed
+b2: embedding completed
+.Completed /tmp/tmp_7l2x0fn/g1-b0-baseline.json
+Completed /tmp/tmp_7l2x0fn/g1-b0-structure.json
+Completed /tmp/tmp_7l2x0fn/g1-b0-baseline.json
+Completed /tmp/tmp_7l2x0fn/g1-b0-structure.json
+.....1/6 custom-01 full incomplete
+2/6 custom-01 mini incomplete
+3/6 custom-01 full_reasoning incomplete
+4/6 custom-01 full incomplete
+5/6 custom-01 mini incomplete
+6/6 custom-01 full_reasoning incomplete
+..1/6 custom-01 full completed
+2/6 custom-01 mini completed
+3/6 custom-01 full_reasoning completed
+4/6 custom-01 full completed
+5/6 custom-01 mini completed
+6/6 custom-01 full_reasoning completed
+..1/36 open-01 full completed
+2/36 open-01 mini completed
+3/36 open-01 full completed
+4/36 open-01 full_reasoning completed
+5/36 open-01 full_reasoning completed
+6/36 open-01 mini completed
+7/36 open-02 full completed
+8/36 open-02 full_reasoning completed
+9/36 open-02 full completed
+10/36 open-02 mini completed
+11/36 open-02 full_reasoning completed
+12/36 open-02 mini completed
+13/36 open-03 mini completed
+14/36 open-03 full_reasoning completed
+15/36 open-03 full completed
+16/36 open-03 full completed
+17/36 open-03 full_reasoning completed
+18/36 open-03 mini completed
+19/36 open-04 full completed
+20/36 open-04 full_reasoning completed
+21/36 open-04 full_reasoning completed
+22/36 open-04 mini completed
+23/36 open-04 mini completed
+24/36 open-04 full completed
+25/36 open-05 full_reasoning completed
+26/36 open-05 full completed
+27/36 open-05 full completed
+28/36 open-05 mini completed
+29/36 open-05 mini completed
+30/36 open-05 full_reasoning completed
+31/36 open-06 full_reasoning completed
+32/36 open-06 mini completed
+33/36 open-06 full_reasoning completed
+34/36 open-06 full completed
+35/36 open-06 full completed
+36/36 open-06 mini completed
+....................2 blind examples; keep private key away from raters
+{
+  "base": {
+    "generated": 1,
+    "rated": 1,
+    "acceptance": 1.0,
+    "mean_rating": 4.0,
+    "originality": null,
+    "genre_fit": null,
+    "best_of_n": 1.0,
+    "mean_within_brief_lexical_similarity": null,
+    "mean_source_overlap": 0.0,
+    "exact_normalized_duplicates": 0,
+    "empty": 0,
+    "hit_limit": 0
+  },
+  "kernel": {
+    "generated": 1,
+    "rated": 1,
+    "acceptance": 1.0,
+    "mean_rating": 4.0,
+    "originality": null,
+    "genre_fit": null,
+    "best_of_n": 1.0,
+    "mean_within_brief_lexical_similarity": null,
+    "mean_source_overlap": 0.0,
+    "exact_normalized_duplicates": 0,
+    "empty": 0,
+    "hit_limit": 0
+  }
+}
+Completed /tmp/tmp7_t6ifcc/g0-b0.json
+............................1/12 v49-01 recombined incomplete
+2/12 v49-01 direct completed
+3/12 v49-01 recombined completed
+4/12 v49-01 direct completed
+5/12 v49-02 direct completed
+6/12 v49-02 recombined completed
+7/12 v49-02 direct completed
+8/12 v49-02 recombined completed
+9/12 v49-03 direct completed
+10/12 v49-03 recombined completed
+11/12 v49-03 recombined completed
+12/12 v49-03 direct completed
+.1/12 v49-01 recombined completed
+2/12 v49-01 direct completed
+3/12 v49-01 recombined completed
+4/12 v49-01 direct completed
+5/12 v49-02 direct completed
+6/12 v49-02 recombined completed
+7/12 v49-02 direct completed
+8/12 v49-02 recombined completed
+9/12 v49-03 direct completed
+10/12 v49-03 recombined completed
+11/12 v49-03 recombined completed
+12/12 v49-03 direct completed
+...1/12 v49-01 recombined completed
+2/12 v49-01 direct completed
+3/12 v49-01 recombined completed
+4/12 v49-01 direct completed
+5/12 v49-02 direct completed
+6/12 v49-02 recombined completed
+7/12 v49-02 direct completed
+8/12 v49-02 recombined completed
+9/12 v49-03 direct completed
+10/12 v49-03 recombined completed
+11/12 v49-03 recombined completed
+12/12 v49-03 direct completed
+.1/12 v49-01 recombined completed
+2/12 v49-01 direct completed
+3/12 v49-01 recombined completed
+4/12 v49-01 direct completed
+5/12 v49-02 direct completed
+6/12 v49-02 recombined completed
+7/12 v49-02 direct completed
+8/12 v49-02 recombined completed
+9/12 v49-03 direct completed
+10/12 v49-03 recombined completed
+11/12 v49-03 recombined completed
+12/12 v49-03 direct completed
+.1/12 v49-01 recombined completed
+2/12 v49-01 direct completed
+3/12 v49-01 recombined completed
+4/12 v49-01 direct completed
+5/12 v49-02 direct completed
+6/12 v49-02 recombined completed
+7/12 v49-02 direct completed
+8/12 v49-02 recombined completed
+9/12 v49-03 direct completed
+10/12 v49-03 recombined completed
+11/12 v49-03 recombined completed
+12/12 v49-03 direct completed
+........./usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34cd60>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34ce50>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34cf40>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34d030>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34d120>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bdcb0bd30>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca88ba60>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca88b970>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34d5d0>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34d4e0>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34d6c0>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/inspect.py:3089: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5bca34d7b0>
+  params = OrderedDict((param.name, param) for param in parameters)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.................
+Pair 1/6 — psychological thriller
+
+A: A new fictional premise with an unusual conflict.
+
+B: A new fictional premise with an unusual conflict.
+
+
+Pair 2/6 — psychological horror
+
+A: A new fictional premise with an unusual conflict.
+
+B: A new fictional premise with an unusual conflict.
+
+
+Pair 2/6 — psychological horror
+
+A: A new fictional premise with an unusual conflict.
+
+B: A new fictional premise with an unusual conflict.
+
+
+Pair 3/6 — psychological thriller
+
+A: A new fictional premise with an unusual conflict.
+
+B: A new fictional premise with an unusual conflict.
+
+
+Pair 4/6 — psychological horror
+
+A: A new fictional premise with an unusual conflict.
+
+B: A new fictional premise with an unusual conflict.
+
+
+Pair 5/6 — crime thriller
+
+A: A new fictional premise with an unusual conflict.
+
+B: A new fictional premise with an unusual conflict.
+
+
+Pair 6/6 — crime thriller
+
+A: A new fictional premise with an unusual conflict.
+
+B: A new fictional premise with an unusual conflict.
+
+1/2 0: complete
+2/2 1: complete
+......1/1 review complete: 1/1; extracted=1 reviewed=1
+.1/2 review complete: 1/1; extracted=1 reviewed=1
+.1/3 review failed: 0/2; extracted=3 reviewed=0
+2/3 review failed: 0/1; extracted=3 reviewed=0
+3/3 review complete: 3/3; extracted=3 reviewed=3
+..1/1 review complete: 3/3; extracted=3 reviewed=3
+..1/3 review complete: 1/1; extracted=1 reviewed=1
+2/3 extract complete: 2/2; extracted=3 reviewed=1
+3/3 review complete: 2/2; extracted=3 reviewed=3
+...1/1 review complete: 1/1; extracted=1 reviewed=1
+.1/20 review failed: 0/1; extracted=4 reviewed=0
+2/20 review failed: 0/1; extracted=4 reviewed=0
+3/20 review failed: 0/1; extracted=4 reviewed=0
+Stopped after three consecutive batches without accepted records. Inspect cache errors before retrying.
+.
+----------------------------------------------------------------------
+Ran 193 tests in 2.519s
+
+OK

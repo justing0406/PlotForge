@@ -1,0 +1,485 @@
+{
+  "plotforge/multilevel.py": {
+    "sha256": "870f3e0bdfa4f59db6fe3b7aa1f663142c9fbe30dabc087df7da393c2470d7f6",
+    "marked": true,
+    "patches": [
+      "plotforge_v33_patch.zip"
+    ]
+  },
+  "plotforge/trajectory.py": {
+    "sha256": "98b7ef56788ce16501d297211073860d4184a0b7e3378b979072d56d9da6c210",
+    "marked": false,
+    "patches": [
+      "plotforge_v3_patch.zip"
+    ]
+  },
+  "plotforge/generative43.py": {
+    "sha256": "9218daaf331bf7eb0467a7a5d79c180e5ad733e50e0aa2b82d3c5e0c556bc994",
+    "marked": false,
+    "patches": [
+      "plotforge_v43_patch.zip"
+    ]
+  },
+  "plotforge/director412.py": {
+    "sha256": "97f737a15748c66478f0cd6ef2e531b6f2c3bf09159afbdecc8603c5f41391e6",
+    "marked": false,
+    "patches": [
+      "plotforge_v412_patch.zip"
+    ]
+  },
+  "plotforge/app51.py": {
+    "sha256": "0d9339abc56a5f5deb0f767c3465df57b76de17b583b259156bee0b221c013b6",
+    "marked": false,
+    "patches": [
+      "plotforge_v51_patch.zip"
+    ]
+  },
+  "plotforge/director.py": {
+    "sha256": "c1b19b3287790e60619520680d63aa1241c06b606d672554981033323306dded",
+    "marked": true,
+    "patches": [
+      "plotforge_v411_hotfix.zip"
+    ]
+  },
+  "plotforge/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "marked": false,
+    "patches": [
+      "plotforge_starter.zip"
+    ]
+  },
+  "plotforge/quality.py": {
+    "sha256": "1475a889d6489bce7aa46d8743bf918a923bb3c77d579433b4a6036abae50868",
+    "marked": true,
+    "patches": [
+      "plotforge_v33_patch.zip"
+    ]
+  },
+  "plotforge/ensemble48.py": {
+    "sha256": "fd85a6c0b49e21c1d9534c642f5503bb90614852115c54959258df67ecf4e269",
+    "marked": true,
+    "patches": [
+      "plotforge_v48_patch.zip"
+    ]
+  },
+  "plotforge/cinematic421.py": {
+    "sha256": "9280aa7875e8d853e0f4028705c85e79a8846cd61e8a3655bb6de32a90b5bf09",
+    "marked": false,
+    "patches": [
+      "plotforge_v421_patch.zip"
+    ]
+  },
+  "plotforge/filmstudy.py": {
+    "sha256": "a627a31a3f8aa62d77145f731aedb37fe71791dd721282f9abe5b3cb6fc12ffb",
+    "marked": true,
+    "patches": [
+      "plotforge_v33_patch.zip"
+    ]
+  },
+  "plotforge/dpo44.py": {
+    "sha256": "0ef97e864a0aa466e27c7f72c4e516d8fa9919f803155ff66d0f2144abb0462d",
+    "marked": false,
+    "patches": [
+      "plotforge_v44_patch.zip"
+    ]
+  },
+  "plotforge/freedom481.py": {
+    "sha256": "1a6c24afe4c8d67eaed32d0c57e8b228dd46cd396542ca7bf331510fa8bd57f8",
+    "marked": false,
+    "patches": [
+      "plotforge_v481_patch.zip"
+    ]
+  },
+  "plotforge/catalog51.py": {
+    "sha256": "213e5be3ee758359ba6fc811c2ac47f35d3d066554fad195162a9c9ea80caf22",
+    "marked": false,
+    "patches": [
+      "plotforge_v51_patch.zip"
+    ]
+  },
+  "plotforge/recombine49.py": {
+    "sha256": "c013a027bf8b0bd4c02e98b51b4b9708a8c0257a2de4d41a822de069d64d50b2",
+    "marked": false,
+    "patches": [
+      "plotforge_v49_patch.zip"
+    ]
+  },
+  "plotforge/dataset.py": {
+    "sha256": "4065d8869d0a6a6979ec4797f8bfbb7020ec246180a4419e14d18377ae10716f",
+    "marked": true,
+    "patches": [
+      "plotforge_v31_patch.zip"
+    ]
+  },
+  "plotforge/planning.py": {
+    "sha256": "b3dca986926c1798777ac567ff4bd579d22b47bea96ce0e925d962d29fff13b0",
+    "marked": true,
+    "patches": [
+      "plotforge_v23_patch.zip"
+    ]
+  },
+  "plotforge/app5.py": {
+    "sha256": "2a43323db4675d3af2c91c2a421435815b155e168ba40e48d6a213412b91567b",
+    "marked": false,
+    "patches": [
+      "plotforge_v5_patch.zip"
+    ]
+  },
+  "plotforge/preferences.py": {
+    "sha256": "ab366f2f35eedf7aefca0047862d0ec559e7d4371b94ef3a181006e912936593",
+    "marked": true,
+    "patches": [
+      "plotforge_v31_patch.zip"
+    ]
+  },
+  "plotforge/capability47.py": {
+    "sha256": "0797b53e312fb691d23ab0fc4d67b46daee9387755c95fa5e935dc689fc4e590",
+    "marked": false,
+    "patches": [
+      "plotforge_v47_patch.zip"
+    ]
+  },
+  "plotforge/cinematic44.py": {
+    "sha256": "b99174a9a4c5fc6deb1e80d5c3c644c5f567f3929b44c1f5aaaef969c260ef97",
+    "marked": false,
+    "patches": [
+      "plotforge_v44_patch.zip"
+    ]
+  },
+  "plotforge/structural_study.py": {
+    "sha256": "14ac98f39914661fc373c377cc7bd7d109957f8da400a2d1badf31fdf2ee0ca4",
+    "marked": true,
+    "patches": [
+      "plotforge_v34b_patch.zip"
+    ]
+  },
+  "plotforge/learned_engine.py": {
+    "sha256": "79702091a1807490825141cdf489fea4979f20cfe31419dbd908ca021901769b",
+    "marked": true,
+    "patches": [
+      "plotforge_v4_patch.zip"
+    ]
+  },
+  "plotforge/context45.py": {
+    "sha256": "8825966b48b62126242eb3858b19215f2a05be848396524097977f1d9143f123",
+    "marked": false,
+    "patches": [
+      "plotforge_v45_patch.zip"
+    ]
+  },
+  "plotforge/cli.py": {
+    "sha256": "b648ffdff5ac769e1520dfe2181512e80661cc341ddae3f3fe1c66ef8d0822be",
+    "marked": true,
+    "patches": [
+      "plotforge_v3_patch.zip"
+    ]
+  },
+  "plotforge/cinematic441.py": {
+    "sha256": "ad21b38a9c1a24f5c3befa1e2a2bd42230b60eee0fd60a03035971f6d235c935",
+    "marked": false,
+    "patches": [
+      "plotforge_v441_patch.zip"
+    ]
+  },
+  "plotforge/preferences44.py": {
+    "sha256": "a87213f952dd8c5954ddf899d8fa0f64197045cb1801e73981290adb56ae0ac9",
+    "marked": false,
+    "patches": [
+      "plotforge_v44_patch.zip"
+    ]
+  },
+  "plotforge/core.py": {
+    "sha256": "b519958b797b8540455334ac6db2e97d13f17f0dac5762f2f781d6c4855fb6a5",
+    "marked": true,
+    "patches": [
+      "plotforge_v22_review_hotfix.zip"
+    ]
+  },
+  "plotforge/diversity.py": {
+    "sha256": "6b0714059b8eba382e21a9a8c18f0e88233b475ed3ccfc8a18ad910913dafbc4",
+    "marked": true,
+    "patches": [
+      "plotforge_v22_patch.zip"
+    ]
+  },
+  "plotforge/generative44.py": {
+    "sha256": "a223bfe27bef06fc063e3cf42be94565dc90c33438c28c4ffba13da357a76818",
+    "marked": false,
+    "patches": [
+      "plotforge_v441_patch.zip"
+    ]
+  },
+  "plotforge/annotate.py": {
+    "sha256": "79d8c9bd985af6591cebffd6a338c65b8f8089d360f7c5b19df603431cae73bc",
+    "marked": true,
+    "patches": [
+      "plotforge_v33_patch.zip"
+    ]
+  },
+  "plotforge/retrieval.py": {
+    "sha256": "1465ee2c7b157517b2ea7bf67b07bff53df9b9816cae9057f3e98917484dcb23",
+    "marked": true,
+    "patches": [
+      "plotforge_v23_patch.zip"
+    ]
+  },
+  "plotforge/quality_study.py": {
+    "sha256": "41b38c81c4401f5327c8b3eb95c799c2f12e407de2fd316e0f777474ee87379f",
+    "marked": true,
+    "patches": [
+      "plotforge_v34a_patch.zip"
+    ]
+  },
+  "plotforge/cinematic_dataset.py": {
+    "sha256": "84729dd75a24c8b425478bf04d3b7062f3b0a5c602f4f7e53c1d62533d23a1e9",
+    "marked": false,
+    "patches": [
+      "plotforge_v42_patch.zip"
+    ]
+  },
+  "plotforge/web51/app.js": {
+    "sha256": "37204c6203aba90c3c782c481d0d4e5b68a98a8b760ad8b2e08906c4714173ce",
+    "marked": false,
+    "patches": [
+      "plotforge_v51_patch.zip"
+    ]
+  },
+  "plotforge/web51/style.css": {
+    "sha256": "123dbbd7d843a5258981c71001ce26d3f56f406dfe32c7d05a14dc9872690997",
+    "marked": false,
+    "patches": [
+      "plotforge_v51_patch.zip"
+    ]
+  },
+  "plotforge/web51/index.html": {
+    "sha256": "53dbac4f344afb8e99e2d630ba3f55b91d136277b9ff5bce50e534132850b997",
+    "marked": false,
+    "patches": [
+      "plotforge_v51_patch.zip"
+    ]
+  },
+  "plotforge/web5/app.js": {
+    "sha256": "af43d1f65df3f6624c3f2a2141e0771026243d3bc8328b3000a82fa310b378d4",
+    "marked": false,
+    "patches": [
+      "plotforge_v5_patch.zip"
+    ]
+  },
+  "plotforge/web5/style.css": {
+    "sha256": "123dbbd7d843a5258981c71001ce26d3f56f406dfe32c7d05a14dc9872690997",
+    "marked": false,
+    "patches": [
+      "plotforge_v5_patch.zip"
+    ]
+  },
+  "plotforge/web5/index.html": {
+    "sha256": "fbf0e211698f22e90e86de72bbf4a066002c9500109f79cb8b569f961471f585",
+    "marked": false,
+    "patches": [
+      "plotforge_v5_patch.zip"
+    ]
+  },
+  "tests/test_v441.py": {
+    "sha256": "26f5ad98332467185a6b1873a37a2149b04b091e25ccaae98acbcfa7968cbc28",
+    "marked": false,
+    "patches": [
+      "plotforge_v441_patch.zip"
+    ]
+  },
+  "tests/test_recombine49.py": {
+    "sha256": "3b819089983a203493d129e285c2723f83a2007148e1100f54c3d7c9ad8a6ef8",
+    "marked": false,
+    "patches": [
+      "plotforge_v49_patch.zip"
+    ]
+  },
+  "tests/test_review_retry.py": {
+    "sha256": "2aad1484875f89297bcfa6cbd62f2fb2a9d1b45f6f8461c281e873034a1794b1",
+    "marked": false,
+    "patches": [
+      "plotforge_v22_review_hotfix.zip"
+    ]
+  },
+  "tests/test_v44.py": {
+    "sha256": "5f9b618c96a11437b8d529f65df9ca8711d22da9284f2752162d09ef50bb1bef",
+    "marked": false,
+    "patches": [
+      "plotforge_v44_patch.zip"
+    ]
+  },
+  "tests/test_director412.py": {
+    "sha256": "b772f0c40ab94c8c37a5143f9b1c8d4c97b2dd2b817883dd676fba485bb45f63",
+    "marked": false,
+    "patches": [
+      "plotforge_v412_patch.zip"
+    ]
+  },
+  "tests/test_catalog51.py": {
+    "sha256": "320f6b2fc261d5446ae567166e61c2cb9329c0d77fb9f110f5d3f11eff236c9d",
+    "marked": false,
+    "patches": [
+      "plotforge_v51_patch.zip"
+    ]
+  },
+  "tests/test_structural_study.py": {
+    "sha256": "c072b43d8c8b93d678ab47e8cf9043674924a015aabe2827dc505669a38831c1",
+    "marked": false,
+    "patches": [
+      "plotforge_v34b_patch.zip"
+    ]
+  },
+  "tests/test_cinematic421.py": {
+    "sha256": "587f5a97f9098a84b9fabefe911cb5b9f4c9d27e265521da33ace25cee995450",
+    "marked": false,
+    "patches": [
+      "plotforge_v421_patch.zip"
+    ]
+  },
+  "tests/test_trajectory.py": {
+    "sha256": "6b9baa642f172a9beafaad283c0fb8b664531ada780dec56e3dc005d62a21bf6",
+    "marked": false,
+    "patches": [
+      "plotforge_v241_hotfix.zip"
+    ]
+  },
+  "tests/test_filmstudy.py": {
+    "sha256": "f1028605db59f5eba4b7a17ad07bf769216192dae306926d848cccc43aa60105",
+    "marked": false,
+    "patches": [
+      "plotforge_v33_patch.zip"
+    ]
+  },
+  "tests/test_app51.py": {
+    "sha256": "8ca24afe28006e7004e91e04240064bc9bccbdc6ebc88e7438725820c468252b",
+    "marked": false,
+    "patches": [
+      "plotforge_v51_patch.zip"
+    ]
+  },
+  "tests/test_retrieval.py": {
+    "sha256": "9b04371ffa69f71f173567440b84df895d25f5e6641328538980972b4422a2ae",
+    "marked": false,
+    "patches": [
+      "plotforge_v23_patch.zip"
+    ]
+  },
+  "tests/test_diversity.py": {
+    "sha256": "c41a1603cb995762330586fe60ee47cb240cc3f1f0a94fab7c820b1aeb0beadb",
+    "marked": true,
+    "patches": [
+      "plotforge_v21_patch.zip"
+    ]
+  },
+  "tests/test_app5.py": {
+    "sha256": "a407bd17e0cf8e9d764de68982b33c3a14231e7a6ad77172cfc0aae41b246b08",
+    "marked": false,
+    "patches": [
+      "plotforge_v5_patch.zip"
+    ]
+  },
+  "tests/test_capability47.py": {
+    "sha256": "b01c6cf022e0752a4dae4016df77c30f782ff1621aff3aeb2a548add8207cf99",
+    "marked": false,
+    "patches": [
+      "plotforge_v47_patch.zip"
+    ]
+  },
+  "tests/test_quality.py": {
+    "sha256": "ae1c5f38715a2a5ed8fa533bda6f5fd71de9fc67df5ef2e916d1405762d08b55",
+    "marked": false,
+    "patches": [
+      "plotforge_v32_patch.zip"
+    ]
+  },
+  "tests/test_director_recovery.py": {
+    "sha256": "3c33b799270f2d96ccdf90451f8a9314415940ce6fe6de0f436790acb79026f9",
+    "marked": false,
+    "patches": [
+      "plotforge_v411_hotfix.zip"
+    ]
+  },
+  "tests/test_ensemble48.py": {
+    "sha256": "ac0f0546cd1fb0ef6cdb23cf0d4198c9f36de1a75efdb6f409e5ccf84744582e",
+    "marked": false,
+    "patches": [
+      "plotforge_v48_patch.zip"
+    ]
+  },
+  "tests/test_multilevel.py": {
+    "sha256": "0a88d4ca3bd64636b21d0a8a8fa1ab0f6a34756e1b9350389ea59b3dfdb781db",
+    "marked": false,
+    "patches": [
+      "plotforge_v31_patch.zip"
+    ]
+  },
+  "tests/test_context45.py": {
+    "sha256": "48d59de82459b9f3e7fb12dcd725c78d85203106cbe7497a0d681fdcafefc868",
+    "marked": false,
+    "patches": [
+      "plotforge_v45_patch.zip"
+    ]
+  },
+  "tests/test_quality_study.py": {
+    "sha256": "5920f0db5a848af1597d8811309ae65598b9790ea7a2186a1df39b1c23e5882b",
+    "marked": false,
+    "patches": [
+      "plotforge_v34a_patch.zip"
+    ]
+  },
+  "tests/test_generative43.py": {
+    "sha256": "4a09fce57354c53ee1185e43f3849fe34344654b720e79c1fb11c348f4147992",
+    "marked": false,
+    "patches": [
+      "plotforge_v43_patch.zip"
+    ]
+  },
+  "tests/test_preferences.py": {
+    "sha256": "b569e29ada4fbb20818fb5a5c2757c2ce7cf4877a7063378f8e0d8192f7e1ee2",
+    "marked": false,
+    "patches": [
+      "plotforge_v3_patch.zip"
+    ]
+  },
+  "tests/test_learned_engine.py": {
+    "sha256": "0cc5584f696391242f59dd7c0a2f31718687a68ab29be639c78814b8e580e6ed",
+    "marked": false,
+    "patches": [
+      "plotforge_v4_patch.zip"
+    ]
+  },
+  "tests/test_freedom481.py": {
+    "sha256": "bad54a83f35cd97463626c992d2b70f8ee6dfbaa0fa21884e2930f7717091ef1",
+    "marked": false,
+    "patches": [
+      "plotforge_v481_patch.zip"
+    ]
+  },
+  "tests/test_core.py": {
+    "sha256": "bb0f4b362de8a20ce142e453ceb46aeb365a76ee1a9a70ab523a47b0fef7f6c5",
+    "marked": false,
+    "patches": [
+      "plotforge_starter.zip"
+    ]
+  },
+  "tests/test_planning.py": {
+    "sha256": "49c5d286f54e3f3c589b4c8d96443094d8e19fd2bd4857946a244e1f4fe312b8",
+    "marked": true,
+    "patches": [
+      "plotforge_v22_patch.zip"
+    ]
+  },
+  "tests/test_director.py": {
+    "sha256": "dddcb8b7a4df7f8632993b5e49d1d14b34e62458fc46db8250f5c5e9584c64b6",
+    "marked": false,
+    "patches": [
+      "plotforge_v41_patch.zip"
+    ]
+  },
+  "tests/test_cinematic_dataset.py": {
+    "sha256": "e2a26c726126b642678749177aab4615ea30f0cd832c4b1fd2f39644eab9ef9b",
+    "marked": false,
+    "patches": [
+      "plotforge_v42_patch.zip"
+    ]
+  }
+}

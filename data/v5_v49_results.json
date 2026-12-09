@@ -1,0 +1,213 @@
+{
+  "version": "4.9.0",
+  "planned_pairs": 6,
+  "complete_pairs": 6,
+  "human_judgments": 6,
+  "ai_excluded": 0,
+  "counts": {
+    "direct": 1,
+    "recombined": 5,
+    "tie": 0,
+    "neither": 0
+  },
+  "recombined_decisive_win_rate": 0.8333333333333334,
+  "groups": {
+    "recombined": {
+      "eligible": 6,
+      "planned": 6,
+      "mean_words": 97.16666666666667,
+      "usage": {
+        "attempts": 6,
+        "unknown_usage": 0,
+        "total_tokens": 2127,
+        "input_tokens": 1405,
+        "output_tokens": 722,
+        "reasoning_tokens": 0,
+        "seconds": 10.097
+      }
+    },
+    "direct": {
+      "eligible": 6,
+      "planned": 6,
+      "mean_words": 95.5,
+      "usage": {
+        "attempts": 6,
+        "unknown_usage": 0,
+        "total_tokens": 1043,
+        "input_tokens": 350,
+        "output_tokens": 693,
+        "reasoning_tokens": 0,
+        "seconds": 10.915000000000001
+      }
+    }
+  },
+  "judgments": [
+    {
+      "pair_id": "v49-01-1",
+      "genre": "psychological thriller",
+      "outcome": "recombined",
+      "feedback": ""
+    },
+    {
+      "pair_id": "v49-02-1",
+      "genre": "psychological horror",
+      "outcome": "recombined",
+      "feedback": ""
+    },
+    {
+      "pair_id": "v49-01-0",
+      "genre": "psychological thriller",
+      "outcome": "recombined",
+      "feedback": ""
+    },
+    {
+      "pair_id": "v49-02-0",
+      "genre": "psychological horror",
+      "outcome": "direct",
+      "feedback": ""
+    },
+    {
+      "pair_id": "v49-03-1",
+      "genre": "crime thriller",
+      "outcome": "recombined",
+      "feedback": ""
+    },
+    {
+      "pair_id": "v49-03-0",
+      "genre": "crime thriller",
+      "outcome": "recombined",
+      "feedback": ""
+    }
+  ],
+  "metrics": {
+    "run_hash": "3b03ef41cf0b696d44ef097509eece5a009bde22b821c8d0deedf16ac08a6602",
+    "status": "completed",
+    "model": "text-embedding-3-small",
+    "usage": {
+      "prompt_tokens": 2016,
+      "total_tokens": 2016
+    },
+    "seconds": 2.381,
+    "detail": [
+      {
+        "id": "b3cd0fa45b509c231c6e47de",
+        "arm": "recombined",
+        "nearest_source": "F03",
+        "max_library_similarity": 0.5651741179316857,
+        "max_retrieved_similarity": 0.5651741179316857,
+        "screen_flag": false
+      },
+      {
+        "id": "ef27c72d393bf805803b48d2",
+        "arm": "direct",
+        "nearest_source": "F03",
+        "max_library_similarity": 0.487624387293038,
+        "max_retrieved_similarity": null,
+        "screen_flag": false
+      },
+      {
+        "id": "e47ccf782be65080874b824f",
+        "arm": "recombined",
+        "nearest_source": "F12",
+        "max_library_similarity": 0.557933753571463,
+        "max_retrieved_similarity": 0.557933753571463,
+        "screen_flag": false
+      },
+      {
+        "id": "9468577dcc61f2cdb2d581c3",
+        "arm": "direct",
+        "nearest_source": "F03",
+        "max_library_similarity": 0.47640299024543237,
+        "max_retrieved_similarity": null,
+        "screen_flag": false
+      },
+      {
+        "id": "30b58bbbc46d82805e8e8f8a",
+        "arm": "direct",
+        "nearest_source": "F12",
+        "max_library_similarity": 0.47701112129211387,
+        "max_retrieved_similarity": null,
+        "screen_flag": false
+      },
+      {
+        "id": "c4611c0f19f1a905bcc08076",
+        "arm": "recombined",
+        "nearest_source": "F03",
+        "max_library_similarity": 0.5356172427684192,
+        "max_retrieved_similarity": 0.5356172427684192,
+        "screen_flag": false
+      },
+      {
+        "id": "1074f5b5589672937161e284",
+        "arm": "direct",
+        "nearest_source": "F01",
+        "max_library_similarity": 0.46687519064533717,
+        "max_retrieved_similarity": null,
+        "screen_flag": false
+      },
+      {
+        "id": "b8fc790b2560ad61e41aaf06",
+        "arm": "recombined",
+        "nearest_source": "F01",
+        "max_library_similarity": 0.5139048061817524,
+        "max_retrieved_similarity": 0.5139048061817524,
+        "screen_flag": false
+      },
+      {
+        "id": "cc7925dc19608d7888d03af5",
+        "arm": "direct",
+        "nearest_source": "F09",
+        "max_library_similarity": 0.5114960516678881,
+        "max_retrieved_similarity": null,
+        "screen_flag": false
+      },
+      {
+        "id": "b2401fd1d2d14ae034edfeb2",
+        "arm": "recombined",
+        "nearest_source": "F05",
+        "max_library_similarity": 0.486854386191796,
+        "max_retrieved_similarity": 0.4795398574973052,
+        "screen_flag": false
+      },
+      {
+        "id": "b21d4dfa302d43161cdc4ff3",
+        "arm": "recombined",
+        "nearest_source": "F10",
+        "max_library_similarity": 0.5592416334195747,
+        "max_retrieved_similarity": 0.5592416334195747,
+        "screen_flag": false
+      },
+      {
+        "id": "12a93f2e8c18a552ab2a816e",
+        "arm": "direct",
+        "nearest_source": "F09",
+        "max_library_similarity": 0.5356489638453831,
+        "max_retrieved_similarity": null,
+        "screen_flag": false
+      }
+    ],
+    "groups": {
+      "direct": {
+        "mean_within_genre_distance": 0.279415511292635,
+        "diversity_pairs": 3,
+        "mean_max_library_similarity": 0.49250978416486546,
+        "flags": 0
+      },
+      "recombined": {
+        "mean_within_genre_distance": 0.43510558855876436,
+        "diversity_pairs": 3,
+        "mean_max_library_similarity": 0.5364543233441151,
+        "flags": 0
+      }
+    },
+    "screen_threshold": 0.85,
+    "limitations": "Heuristic cosine screening, not calibrated plagiarism or originality detection."
+  },
+  "limitations": [
+    "Small development pilot; paired preferences are not absolute acceptance ratings.",
+    "Historical AI-authored reference library, partly verified; no film-success cutoff.",
+    "Same model and output target, but added source context differs in length.",
+    "Missing or incomplete pairs are not human rejections.",
+    "Source similarity is screening only."
+  ]
+}

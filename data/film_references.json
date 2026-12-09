@@ -1,0 +1,290 @@
+[
+  {
+    "id": "F01",
+    "title": "The Killing of a Sacred Deer",
+    "year": 2017,
+    "genre": "psychological horror",
+    "story": {
+      "logline": "A surgeon finds his household subject to an inexplicable demand from a boy connected to his past.",
+      "protagonist_goal": "Keep his family alive without accepting the demand.",
+      "central_mechanism": "An unexplained condition makes his family progressively ill.",
+      "source_of_conflict": "His obligations as a father conflict with responsibility for a past death.",
+      "escalation": "Attempts to find a medical solution fail and the family bargains over survival.",
+      "ending": "He accepts a terrible choice; the surviving family later encounters the boy."
+    },
+    "technique": "Make the consequences of an inexplicable condition concrete; do not solve its origin.",
+    "source_url": "https://www.criterion.com/current/posts/4580-cannes-2017-yorgos-lanthimos-s-the-killing-of-a-sacred-deer",
+    "verification": "partial metadata/premise checked",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F02",
+    "title": "The Invitation",
+    "year": 2015,
+    "genre": "psychological horror",
+    "story": {
+      "logline": "A man attends a dinner hosted by his former wife and worries that the gathering is not innocent.",
+      "protagonist_goal": "Determine whether his discomfort is justified without alienating the guests.",
+      "central_mechanism": "Social etiquette and unequal information constrain action; no supernatural rule is needed.",
+      "source_of_conflict": "The hosts demand trust while the visitor cannot distinguish danger from his own suspicion.",
+      "escalation": "Small breaches of hospitality make leaving or confronting the hosts increasingly urgent.",
+      "ending": "The gathering becomes dangerous; survivors see signs that similar events are occurring elsewhere."
+    },
+    "technique": "Make politeness a practical obstacle to investigating danger.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F03",
+    "title": "The Conversation",
+    "year": 1974,
+    "genre": "psychological thriller",
+    "story": {
+      "logline": "A surveillance specialist becomes disturbed by a recording he has been hired to make.",
+      "protagonist_goal": "Understand the danger suggested by the recording.",
+      "central_mechanism": "The meaning of recorded speech changes with context and emphasis.",
+      "source_of_conflict": "His professional secrecy conflicts with his fear of complicity.",
+      "escalation": "He misinterprets the relationship between the people whose conversation he recorded.",
+      "ending": "He suspects he is under surveillance and destroys his apartment searching for evidence."
+    },
+    "technique": "Let the same observable evidence support different readings as context changes.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F04",
+    "title": "Rear Window",
+    "year": 1954,
+    "genre": "psychological thriller",
+    "story": {
+      "logline": "An injured photographer suspects a neighbor of a crime while watching the courtyard from his apartment.",
+      "protagonist_goal": "Find out what happened without being able to investigate freely.",
+      "central_mechanism": "Restricted physical viewpoint limits evidence.",
+      "source_of_conflict": "Friends question his interpretation and must decide whether to act on it.",
+      "escalation": "His investigation exposes people he cares about to danger.",
+      "ending": "The neighbor confronts him; the aftermath returns to the courtyard and its routines."
+    },
+    "technique": "Turn limited access to information into choices with consequences for others.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F05",
+    "title": "After Hours",
+    "year": 1985,
+    "genre": "dark comedy",
+    "story": {
+      "logline": "An office worker goes downtown for a date and struggles to get home through an increasingly bizarre night.",
+      "protagonist_goal": "Get back to his apartment.",
+      "central_mechanism": "Ordinary misunderstandings and logistical obstacles accumulate.",
+      "source_of_conflict": "People he encounters have their own motives and incompatible interpretations.",
+      "escalation": "Each attempted escape creates a new predicament.",
+      "ending": "He ends up back at his workplace at the beginning of another workday."
+    },
+    "technique": "Let attempted solutions cause the next problem instead of adding random obstacles.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F06",
+    "title": "The Apartment",
+    "year": 1960,
+    "genre": "dark comedy",
+    "story": {
+      "logline": "An employee lends his apartment to executives seeking privacy and becomes attached to a woman involved with his boss.",
+      "protagonist_goal": "Advance at work without sacrificing his personal life.",
+      "central_mechanism": "A private space becomes a currency in an informal workplace economy.",
+      "source_of_conflict": "Career advancement clashes with affection and self-respect.",
+      "escalation": "The arrangement becomes personally costly when the woman needs his help.",
+      "ending": "He refuses the arrangement and the woman chooses to join him."
+    },
+    "technique": "Make a mundane resource valuable to several characters for incompatible reasons.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F07",
+    "title": "The Lobster",
+    "year": 2015,
+    "genre": "absurdism",
+    "story": {
+      "logline": "A single man enters an institution where remaining unpartnered carries an extraordinary penalty.",
+      "protagonist_goal": "Find a way to survive compulsory matchmaking.",
+      "central_mechanism": "A society enforces romantic coupling as an administrative requirement.",
+      "source_of_conflict": "Both the institution and its opponents impose restrictive ideas about intimacy.",
+      "escalation": "He leaves one regime for another and encounters a relationship threatened by their rules.",
+      "ending": "A final intimate decision is left unresolved."
+    },
+    "technique": "Treat an absurd rule as routine and show competing social systems rather than explaining the world.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F08",
+    "title": "The Exterminating Angel",
+    "year": 1962,
+    "genre": "absurdism",
+    "story": {
+      "logline": "Guests at an elegant dinner discover that they cannot bring themselves to leave the room.",
+      "protagonist_goal": "Find a way to leave the gathering.",
+      "central_mechanism": "An inexplicable barrier prevents departure despite an apparently open exit.",
+      "source_of_conflict": "Social status and manners deteriorate as collective needs become urgent.",
+      "escalation": "Shortages and resentment expose the fragility of their conventions.",
+      "ending": "A reenactment permits escape; a later gathering encounters a similar predicament."
+    },
+    "technique": "Introduce one restriction and observe the breakdown of everyday conventions.",
+    "source_url": "https://www.criterion.com/films/1076-the-exterminating-angel",
+    "verification": "partial metadata/premise checked",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F09",
+    "title": "High and Low",
+    "year": 1963,
+    "genre": "crime thriller",
+    "story": {
+      "logline": "A wealthy executive faces a ransom demand after someone close to his household is abducted instead of his own child.",
+      "protagonist_goal": "Decide whether to sacrifice his fortune to save someone else’s child.",
+      "central_mechanism": "A mistaken target creates a moral dilemma and a separate investigation.",
+      "source_of_conflict": "Financial ambition conflicts with responsibility toward a less powerful family.",
+      "escalation": "His decision changes his economic position and shifts the story toward the investigation.",
+      "ending": "The culprit and executive meet after the case, exposing their incompatible perspectives."
+    },
+    "technique": "Change the stakes of an objective without changing the character’s ability to choose.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F10",
+    "title": "Good Time",
+    "year": 2017,
+    "genre": "crime thriller",
+    "story": {
+      "logline": "A man spends a frantic night trying to help his brother after a failed crime.",
+      "protagonist_goal": "Get his brother out of trouble.",
+      "central_mechanism": "No extraordinary mechanism; desperate improvisation and mistaken assumptions drive events.",
+      "source_of_conflict": "His claimed devotion conflicts with the harm he imposes on others.",
+      "escalation": "Successive attempts to fix the situation create new liabilities and involve strangers.",
+      "ending": "His efforts fail; the brother is seen in a setting apart from him."
+    },
+    "technique": "Make every attempted solution change the situation irreversibly.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F11",
+    "title": "Coherence",
+    "year": 2013,
+    "genre": "science fiction",
+    "story": {
+      "logline": "A dinner party becomes unstable when guests encounter evidence of alternate versions of their gathering.",
+      "protagonist_goal": "Find a safe way to navigate the changing situation.",
+      "central_mechanism": "A cosmic event makes neighboring versions of the same gathering accessible.",
+      "source_of_conflict": "Friends disagree about identity, trust and which version of their lives they should preserve.",
+      "escalation": "Attempts to distinguish the versions undermine their confidence in one another.",
+      "ending": "A guest tries to substitute herself into a more desirable version and discovers the problem persists."
+    },
+    "technique": "Use a speculative rule to intensify existing interpersonal tensions.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F12",
+    "title": "Groundhog Day",
+    "year": 1993,
+    "genre": "science fiction",
+    "story": {
+      "logline": "A cynical broadcaster repeats a day in a small town with everyone else unaware of the repetition.",
+      "protagonist_goal": "Escape the repetition and eventually find a way to live within it.",
+      "central_mechanism": "The same day resets while his memories persist.",
+      "source_of_conflict": "His pursuit of control cannot produce genuine reciprocal relationships.",
+      "escalation": "He changes strategies as manipulation and despair prove inadequate.",
+      "ending": "A changed pattern of behavior precedes the return of ordinary time."
+    },
+    "technique": "Use repetition to reveal changes in strategy rather than repeat the same scene function.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F13",
+    "title": "Being John Malkovich",
+    "year": 1999,
+    "genre": "surrealism",
+    "story": {
+      "logline": "A frustrated puppeteer finds a passage into the consciousness of an actor.",
+      "protagonist_goal": "Use the discovery to change his disappointing life.",
+      "central_mechanism": "A portal grants temporary access to another person’s experience.",
+      "source_of_conflict": "Several people want the same access for incompatible intimate and professional reasons.",
+      "escalation": "Control over the experience becomes a struggle over autonomy.",
+      "ending": "The protagonist is trapped observing a life he cannot control."
+    },
+    "technique": "Give an extraordinary resource multiple competing uses rooted in ordinary desires.",
+    "source_url": "https://www.criterion.com/films/28055-being-john-malkovich",
+    "verification": "partial metadata/premise checked",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F14",
+    "title": "Rashomon",
+    "year": 1950,
+    "genre": "psychological thriller",
+    "story": {
+      "logline": "Travelers sheltering from rain debate incompatible accounts of a crime.",
+      "protagonist_goal": "Make sense of testimony that does not agree.",
+      "central_mechanism": "The film presents competing recollections without granting any one account automatic authority.",
+      "source_of_conflict": "Each witness has an interest in how the event is understood.",
+      "escalation": "New testimony destabilizes earlier interpretations.",
+      "ending": "A separate act of kindness offers a response to the uncertainty without resolving the crime."
+    },
+    "technique": "Let conflicting accounts reveal the tellers’ interests, not merely obscure the answer.",
+    "source_url": "https://www.criterion.com/films/307",
+    "verification": "partial metadata/premise checked",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F15",
+    "title": "Ikiru",
+    "year": 1952,
+    "genre": "drama",
+    "story": {
+      "logline": "A bureaucrat learns he is terminally ill and tries to make his remaining time matter.",
+      "protagonist_goal": "Complete a useful public project before dying.",
+      "central_mechanism": "Institutional inertia makes a modest practical objective difficult.",
+      "source_of_conflict": "Colleagues and procedures resist his effort while his time runs out.",
+      "escalation": "He persists through administrative obstacles; later colleagues reconstruct his actions.",
+      "ending": "His project survives him, though the institution largely returns to its old habits."
+    },
+    "technique": "Use a concrete task to express an abstract theme, then reframe it through others’ accounts.",
+    "source_url": "https://www.criterion.com/films/353",
+    "verification": "partial metadata/premise checked",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  },
+  {
+    "id": "F16",
+    "title": "A Separation",
+    "year": 2011,
+    "genre": "drama",
+    "story": {
+      "logline": "A marital dispute and a conflict with a hired caregiver draw two families into a legal and moral crisis.",
+      "protagonist_goal": "Protect family obligations and defend competing accounts of an incident.",
+      "central_mechanism": "Ordinary institutions and incomplete information mediate the conflict.",
+      "source_of_conflict": "Each family has understandable interests that cannot all be satisfied.",
+      "escalation": "Attempts to establish responsibility expose omissions and conflicting duties.",
+      "ending": "The family faces an unresolved choice about its future."
+    },
+    "technique": "Give opposing characters independently credible motives and make truth costly to each.",
+    "source_url": null,
+    "verification": "unverified editorial draft",
+    "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+  }
+]

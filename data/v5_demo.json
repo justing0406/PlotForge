@@ -1,0 +1,185 @@
+{
+  "version": "5.0",
+  "brief": "Generate a gripping psychological thriller film idea.",
+  "genre": "psychological thriller",
+  "mode": "mixed",
+  "seed": 49,
+  "recorded": true,
+  "candidates": [
+    {
+      "id": "C1",
+      "arm": "recombined",
+      "sources": [
+        {
+          "id": "F03",
+          "title": "The Conversation",
+          "year": 1974,
+          "genre": "psychological thriller",
+          "mechanism": "The meaning of recorded speech changes with context and emphasis.",
+          "conflict": "His professional secrecy conflicts with his fear of complicity.",
+          "technique": "Let the same observable evidence support different readings as context changes.",
+          "reference": "A surveillance specialist becomes disturbed by a recording he has been hired to make.",
+          "source_url": null,
+          "verification": "unverified editorial draft",
+          "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+        },
+        {
+          "id": "F13",
+          "title": "Being John Malkovich",
+          "year": 1999,
+          "genre": "surrealism",
+          "mechanism": "A portal grants temporary access to another person’s experience.",
+          "conflict": "Several people want the same access for incompatible intimate and professional reasons.",
+          "technique": "Give an extraordinary resource multiple competing uses rooted in ordinary desires.",
+          "reference": "A frustrated puppeteer finds a passage into the consciousness of an actor.",
+          "source_url": "https://www.criterion.com/films/28055-being-john-malkovich",
+          "verification": "partial metadata/premise checked",
+          "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+        }
+      ],
+      "text": "A court-appointed transcript analyst discovers a rare neural archive that can let one person briefly inhabit another’s sensory memory, but only while listening to recordings of that person speaking under stress. When she uses it to verify whether a whistleblower’s testimony was coerced, she finds the same phrases can imply innocence, blackmail, or murder depending on which emotions she inhabits at the moment of hearing. Soon the whistleblower, her employer, and the victim’s family all demand access for reasons that cannot coexist, and every new session makes her less certain whose memories are authentic and whose are planted.",
+      "status": "completed"
+    },
+    {
+      "id": "C2",
+      "arm": "direct",
+      "sources": [],
+      "text": "A grief-stricken audio restorer is hired to clean a century-old set of cassette tapes found sealed behind a demolished apartment wall. As she removes layers of static, she discovers the recordings are not archival—they are live transmissions of conversations taking place in her own apartment, including private arguments she hasn’t had yet. Every attempt to verify the source deepens her isolation: neighbors deny hearing anything, her files corrupt themselves overnight, and the voices begin predicting her next choices with unnerving accuracy. When she recognizes her own voice speaking on a tape dated years before she was born, she starts to suspect someone is using her memories to rewrite her life.",
+      "status": "completed"
+    },
+    {
+      "id": "C3",
+      "arm": "recombined",
+      "sources": [
+        {
+          "id": "F14",
+          "title": "Rashomon",
+          "year": 1950,
+          "genre": "psychological thriller",
+          "mechanism": "The film presents competing recollections without granting any one account automatic authority.",
+          "conflict": "Each witness has an interest in how the event is understood.",
+          "technique": "Let conflicting accounts reveal the tellers’ interests, not merely obscure the answer.",
+          "reference": "Travelers sheltering from rain debate incompatible accounts of a crime.",
+          "source_url": "https://www.criterion.com/films/307",
+          "verification": "partial metadata/premise checked",
+          "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+        },
+        {
+          "id": "F12",
+          "title": "Groundhog Day",
+          "year": 1993,
+          "genre": "science fiction",
+          "mechanism": "The same day resets while his memories persist.",
+          "conflict": "His pursuit of control cannot produce genuine reciprocal relationships.",
+          "technique": "Use repetition to reveal changes in strategy rather than repeat the same scene function.",
+          "reference": "A cynical broadcaster repeats a day in a small town with everyone else unaware of the repetition.",
+          "source_url": null,
+          "verification": "unverified editorial draft",
+          "representation": "AI-authored analytical synopsis; not a transcript or human rating"
+        }
+      ],
+      "text": "After a citywide blackout, a labor mediator wakes to find the same public hearing beginning again, with one key witness dead every time. He remembers each reset, but everyone else insists the previous version never happened, and each has a reason to shape the official story: a politician protecting a scandal, a nurse hiding a mistake, a tenant fighting eviction. As the day loops, he uses subtle changes in his approach to pry loose contradictions, only to realize the hearing isn’t exposing the truth so much as testing who can control it.",
+      "status": "completed"
+    },
+    {
+      "id": "C4",
+      "arm": "direct",
+      "sources": [],
+      "text": "A grief-stricken sound engineer takes a job restoring a damaged audio archive for a famous missing-persons case from twenty years ago. As she isolates hidden frequencies buried beneath the recordings, she begins hearing a child’s voice describing events that haven’t happened yet in her own apartment. The messages grow increasingly intimate, revealing details only the engineer could know, until she suspects the source is not the archive but someone inside her locked life—watching, listening, and manipulating the very evidence she’s supposed to repair.",
+      "status": "completed"
+    }
+  ],
+  "events": [
+    {
+      "id": "b3cd0fa45b509c231c6e47de",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 231,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 121,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 352
+      },
+      "seconds": 3.544
+    },
+    {
+      "id": "ef27c72d393bf805803b48d2",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 58,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 132,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 190
+      },
+      "seconds": 1.978
+    },
+    {
+      "id": "e47ccf782be65080874b824f",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 237,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 110,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 347
+      },
+      "seconds": 2.037
+    },
+    {
+      "id": "9468577dcc61f2cdb2d581c3",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 58,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 163
+      },
+      "seconds": 1.477
+    }
+  ],
+  "warnings": [
+    "Recorded V4.9 pilot; no new generation calls. Ranking and development use live API."
+  ]
+}

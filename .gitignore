@@ -1,0 +1,55 @@
+.venv/
+.env
+__pycache__/
+runs/
+*.pyc
+
+# Operating system files
+.DS_Store
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Restricted source data and derived datasets
+data/v42_sources/
+datasets/
+*.sqlite3
+*.sqlite
+*.db
+
+# Local experiment records
+runs/
+preferences/
+experiments/*
+!experiments/README.md
+
+# Review film-derived records before publishing
+data/film_references.json
+data/v5_demo.json
+data/v5_v49_results.json
+
+# Model checkpoints and archives
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.zip
+checkpoints/
+
+# Local build artifacts
+build/
+dist/
+*.egg-info/

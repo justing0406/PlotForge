@@ -1,0 +1,159 @@
+{
+  "sections": [
+    {
+      "title": "V4.9 \u00b7 Cinematic recombination",
+      "context": "Actual six paired human judgments and one embedding batch, same mini model.",
+      "metrics": [
+        {
+          "label": "Recombination wins",
+          "display": "5 / 6",
+          "value": 5,
+          "max": 6
+        },
+        {
+          "label": "Direct wins",
+          "display": "1 / 6",
+          "value": 1,
+          "max": 6
+        },
+        {
+          "label": "Direct semantic distance",
+          "display": "0.279",
+          "value": 0.2794155,
+          "max": 1
+        },
+        {
+          "label": "Recombined semantic distance",
+          "display": "0.435",
+          "value": 0.4351056,
+          "max": 1
+        },
+        {
+          "label": "Screen flags",
+          "display": "0 / 12",
+          "value": 0,
+          "max": 12
+        }
+      ],
+      "limitations": "One evaluator; three diversity pairs per arm. Relative preference, not absolute acceptance. Similarity threshold uncalibrated. Two-sided binomial p=0.21875 under independent fair-coin assumption."
+    },
+    {
+      "title": "V4.8.1 \u00b7 Open prompts",
+      "context": "36 human-rated ideas; no candidate rated 4 or higher.",
+      "metrics": [
+        {
+          "label": "Mini creative potential",
+          "display": "1.58 / 5",
+          "value": 1.5833,
+          "max": 5
+        },
+        {
+          "label": "Full creative potential",
+          "display": "1.58 / 5",
+          "value": 1.5833,
+          "max": 5
+        },
+        {
+          "label": "Full with reasoning",
+          "display": "1.79 / 5",
+          "value": 1.7917,
+          "max": 5
+        }
+      ],
+      "limitations": "Different genres and lengths from V4.8; not causal prompt-specificity ablation."
+    },
+    {
+      "title": "V4.8 \u00b7 Heterogeneous search",
+      "context": "48 candidates, 37 rated. Mixed pool reused fixed slots from homogeneous pools.",
+      "metrics": [
+        {
+          "label": "Mini diversity",
+          "display": "0.424",
+          "value": 0.424277,
+          "max": 1
+        },
+        {
+          "label": "Full diversity",
+          "display": "0.495",
+          "value": 0.49471,
+          "max": 1
+        },
+        {
+          "label": "Mixed diversity",
+          "display": "0.510",
+          "value": 0.509646,
+          "max": 1
+        },
+        {
+          "label": "AI critic rank correlation",
+          "display": "\u22120.100",
+          "value": null,
+          "max": null
+        },
+        {
+          "label": "Legacy ranker correlation",
+          "display": "+0.314",
+          "value": null,
+          "max": null
+        }
+      ],
+      "limitations": "No observed accepted ideas; 11 unrated. Legacy ranker evaluated on two briefs only; four extraction batches failed."
+    },
+    {
+      "title": "V3.4A \u00b7 Preference prediction",
+      "context": "Leave-one-genre-out original-concept pilot; 93 labeled concepts, six positives.",
+      "metrics": [
+        {
+          "label": "Ratings logistic ROC AUC",
+          "display": "0.875",
+          "value": 0.875,
+          "max": 1
+        },
+        {
+          "label": "Semantic logistic ROC AUC",
+          "display": "0.582",
+          "value": 0.582,
+          "max": 1
+        },
+        {
+          "label": "Combined ROC AUC",
+          "display": "0.835",
+          "value": 0.835,
+          "max": 1
+        }
+      ],
+      "limitations": "Only two genres contained positives; single evaluator; exploratory and not calibrated for current prose premises."
+    },
+    {
+      "title": "V4.3 / V4.4.1 \u00b7 Fine-tuning",
+      "context": "Historical Qwen LoRA and QLoRA research alternatives; not live application dependencies.",
+      "metrics": [
+        {
+          "label": "1.5B kernel validation loss before",
+          "display": "4.5733",
+          "value": null,
+          "max": null
+        },
+        {
+          "label": "1.5B kernel best validation loss",
+          "display": "3.2893",
+          "value": null,
+          "max": null
+        },
+        {
+          "label": "7B abstract validation loss before",
+          "display": "4.0411",
+          "value": null,
+          "max": null
+        },
+        {
+          "label": "7B abstract validation loss after",
+          "display": "2.5432",
+          "value": null,
+          "max": null
+        }
+      ],
+      "limitations": "Loss reduction is not evidence of improved creativity. Historical training logs and adapters remain separate."
+    }
+  ]
+}

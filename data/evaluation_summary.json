@@ -1,0 +1,84 @@
+{
+  "provenance": "Aggregate-only transcription/extraction of recorded pilot metrics; no raw plot text, user-level labels or credentials. Review source terms before publishing.",
+  "v49": {
+    "counts": {
+      "direct": 1,
+      "recombined": 5,
+      "tie": 0,
+      "neither": 0
+    },
+    "human_judgments": 6,
+    "diversity": {
+      "direct": {
+        "mean_within_genre_distance": 0.279415511292635,
+        "diversity_pairs": 3,
+        "mean_max_library_similarity": 0.49250978416486546,
+        "flags": 0
+      },
+      "recombined": {
+        "mean_within_genre_distance": 0.43510558855876436,
+        "diversity_pairs": 3,
+        "mean_max_library_similarity": 0.5364543233441151,
+        "flags": 0
+      }
+    },
+    "limitations": [
+      "Small development pilot; paired preferences are not absolute acceptance ratings.",
+      "Historical AI-authored reference library, partly verified; no film-success cutoff.",
+      "Same model and output target, but added source context differs in length.",
+      "Missing or incomplete pairs are not human rejections.",
+      "Source similarity is screening only."
+    ]
+  },
+  "v481": {
+    "mini": {
+      "rated": 12,
+      "accepted": 0,
+      "mean_human_rating": 1.5833333333333333,
+      "mean_best_of_2": 2.1666666666666665,
+      "total_tokens": 7351,
+      "mean_seconds": 4.449416666666667,
+      "mean_words": 434.9166666666667
+    },
+    "full": {
+      "rated": 12,
+      "accepted": 0,
+      "mean_human_rating": 1.5833333333333333,
+      "mean_best_of_2": 1.9166666666666667,
+      "total_tokens": 11606,
+      "mean_seconds": 31.973333333333333,
+      "mean_words": 721.5
+    },
+    "full_reasoning": {
+      "rated": 12,
+      "accepted": 0,
+      "mean_human_rating": 1.7916666666666667,
+      "mean_best_of_2": 2,
+      "total_tokens": 15129,
+      "mean_seconds": 37.714333333333336,
+      "mean_words": 719
+    }
+  },
+  "v51": {
+    "requests": 8,
+    "completed": 8,
+    "tokens": 18032,
+    "seconds": 51.172000000000004,
+    "indexed": 16788,
+    "matched": 17153,
+    "eligible": 628,
+    "strategy": "related",
+    "distance": 0.38742840387225164,
+    "structural_errors": 0
+  },
+  "v34a": {
+    "roc_auc": {
+      "ratings": 0.875,
+      "semantic": 0.582,
+      "combined": 0.835
+    },
+    "original_binary_examples": 93,
+    "positive": 6,
+    "note": "Rounded historical report; exploratory single-rater evaluation."
+  }
+}

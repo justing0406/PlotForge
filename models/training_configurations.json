@@ -1,0 +1,95 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "arm": "foundation",
+    "seed": 42,
+    "epochs": 3,
+    "learning_rate": 0.0001,
+    "max_length": 256,
+    "batch": 1,
+    "gradient_accumulation": 8,
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.52.3",
+      "peft": "0.15.2",
+      "accelerate": "1.7.0"
+    },
+    "evidence_file": "v43_foundation_training.json",
+    "split_counts": {
+      "test": 16,
+      "validation": 15,
+      "train": 157
+    }
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "arm": "kernel",
+    "seed": 42,
+    "epochs": 3,
+    "learning_rate": 0.0001,
+    "max_length": 256,
+    "batch": 1,
+    "gradient_accumulation": 8,
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.52.3",
+      "peft": "0.15.2",
+      "accelerate": "1.7.0"
+    },
+    "evidence_file": "v43_kernel_training.json",
+    "split_counts": {
+      "test": 16,
+      "validation": 15,
+      "train": 157
+    }
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "arm": "premise",
+    "seed": 42,
+    "epochs": 3,
+    "learning_rate": 0.0001,
+    "max_length": 256,
+    "batch": 1,
+    "gradient_accumulation": 8,
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.52.3",
+      "peft": "0.15.2",
+      "accelerate": "1.7.0"
+    },
+    "evidence_file": "v43_premise_training.json",
+    "split_counts": {
+      "test": 16,
+      "validation": 15,
+      "train": 157
+    }
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "arm": "abstract",
+    "seed": 42,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "max_length": 512,
+    "batch": 1,
+    "gradient_accumulation": 8,
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.52.3",
+      "peft": "0.15.2",
+      "accelerate": "1.7.0",
+      "bitsandbytes": "0.49.0"
+    },
+    "evidence_file": "v441_abstract_training.json",
+    "split_counts": {
+      "test": 53,
+      "validation": 45,
+      "train": 362
+    }
+  }
+]
