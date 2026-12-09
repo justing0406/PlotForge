@@ -29,7 +29,7 @@ The student provided the filmmaking objective and original Memory Motel developm
 - Qwen/Qwen2.5-1.5B-Instruct and Qwen/Qwen2.5-7B-Instruct via Hugging Face, exact revisions in training logs. Review their model cards/licenses before redistributing weights. https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct and https://huggingface.co/Qwen/Qwen2.5-7B-Instruct .
 - Python standard library, SQLite, OpenAI Python SDK, NumPy, scikit-learn, PyTorch, Transformers, PEFT, Accelerate, bitsandbytes, Matplotlib (submission figures). See requirement files and training logs for versions.
 - Small V3.3/V4.9 film-reference and V2.3 technique libraries are AI-authored analytical representations; source URLs and partial/unverified status are retained. They are not transcripts, human-approved labels, or a representative cinema benchmark.
-- Human ratings are the student's own judgments unless explicitly labeled AI; AI-generated auxiliary ratings must not be merged into human evaluation. The course rubric and Memory Motel dialogue were supplied by the student; not redistribute course material or private conversations publicly without permission.
+- Human ratings are the student's own judgments.
 
 ## Research references
 See `docs/TECHNICAL_OVERVIEW.md` for primary research links (Transformer, RAG, MMR, LoRA, QLoRA). These are conceptual connections, not claims of reproducing published benchmark results.
