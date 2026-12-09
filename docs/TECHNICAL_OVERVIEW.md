@@ -27,6 +27,3 @@ The student rated original concepts on a 1–5 scale; ratings ≥4 positive, ≤
 - Carbonell and Goldstein (1998), *The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries*, SIGIR, https://doi.org/10.1145/290941.291025 — relevance/redundancy tradeoff adapted to candidate film premises.
 - Hu et al. (2022), *LoRA: Low-Rank Adaptation of Large Language Models*, ICLR. https://www.microsoft.com/en-us/research/publication/lora-low-rank-adaptation-of-large-language-models/ — frozen pretrained weights with trainable low-rank updates.
 - Dettmers et al. (2023), *QLoRA: Efficient Finetuning of Quantized LLMs*, NeurIPS. https://proceedings.neurips.cc/paper_files/paper/2023/hash/1feb87871436031bdc0f2beaa62a049b-Abstract-Conference.html — backpropagation through a frozen quantized base to adapters.
-
-## Questions to be able to answer yourself
-Why sample sources before generation instead of MMR only after? Why do more model tokens not guarantee creativity? What is held out and what is weakly labeled? Why use ROC AUC plus AP under severe imbalance? Why is the source threshold not plagiarism detection? Which modules are actually in the final app? Which experiments were negative? Which AI-generated pieces did you verify or modify? Explain these in your own words; do not merely read this guide.
