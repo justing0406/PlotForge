@@ -13,8 +13,6 @@ The student provided the filmmaking objective and original Memory Motel developm
 - A local server returned `Not found`; the workflow switched to port 8502 and V5.1 was subsequently verified in the browser.
 - Human evaluation revealed that AI critic scores did not consistently track the student's preferences; the final studio leaves the decision to the human.
 
-**Student action:** add specific code you personally modified (or explicitly say none), what you understood and verified, how you debugged errors, and any additional tools or external code you used. Check these statements against your actual experience. Do not claim a modification you did not make. Keep AI attribution for this submission package too.
-
 ## Data and models
 - CMU Movie Summary Corpus: David Bamman, Brendan O'Connor, Noah A. Smith (2013), *Learning Latent Personas of Film Characters*, ACL. https://www.cs.cmu.edu/~ark/personas/ . Wikipedia plot summaries and Freebase metadata; Creative Commons Attribution-ShareAlike as stated by the corpus provider. Verify applicable license version and attribution/share-alike conditions before redistribution.
 - MovieLens 32M: GroupLens, University of Minnesota. F. Maxwell Harper and Joseph A. Konstan (2015), *The MovieLens Datasets: History and Context*, ACM TiiS 5(4), DOI 10.1145/2827872. https://grouplens.org/datasets/movielens/32m/ and https://files.grouplens.org/datasets/movielens/ml-32m-README.html . Research-use conditions, acknowledgement, redistribution conditions and no commercial use without permission. GroupLens additionally advises seeking permission for public redistribution. No endorsement implied. Use of third-party API transmission and downstream artifacts must be reviewed separately.
