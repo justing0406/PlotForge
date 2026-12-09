@@ -17,9 +17,9 @@ python -m plotforge.app51 --port 8502 --max-calls 60
 Open http://127.0.0.1:8502/. The recorded V4.9 pilot can be loaded without an API key; live generation requires `OPENAI_API_KEY` set locally. For the full catalog, follow [SETUP.md](SETUP.md) to download authorized sources, build the index and review source/API terms before enabling `--ack-source-terms`. Do not commit keys or raw datasets. Save JSON before refreshing.
 
 ## Video Links
-- Nontechnical demo: [ADD ACTUAL VIDEO LINK BEFORE SUBMISSION]
-- Technical walkthrough: [ADD ACTUAL VIDEO LINK BEFORE SUBMISSION]
-- Hosted demonstration: **[ADD ONLY AFTER HOSTING AND VERIFYING]** (optional restricted-data-free profile; full catalog remains local).
+- Nontechnical demo: videos/demo.mp4
+- Technical walkthrough: videos/technical_walkthrough.mp4
+
 
 ## Evaluation
 | Experiment | Measured result | Interpretation |
