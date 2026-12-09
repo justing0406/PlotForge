@@ -1,4 +1,4 @@
-# Attribution — student review required before submission
+# Attribution
 
 ## AI development tools
 ChatGPT was used extensively as a collaborative development assistant across V1–V5.1 and for preparing the final submission documents. It generated substantial portions of Python implementation, browser HTML/CSS/JS, test suites, prompts, dataset tooling, and experimental analyses. The project is not represented as independently handwritten source code. AI also proposed algorithms and suggested experimental configurations. Existing source comments/docstrings identify AI-assisted code in many modules; the attribution audit checks remaining files. Retain any more specific attribution and add missing comments at the file, class, or function level in accordance with the course policy.
