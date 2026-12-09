@@ -17,8 +17,9 @@ python -m plotforge.app51 --port 8502 --max-calls 60
 Open http://127.0.0.1:8502/. The recorded V4.9 pilot can be loaded without an API key; live generation requires `OPENAI_API_KEY` set locally. For the full catalog, follow [SETUP.md](SETUP.md) to download authorized sources, build the index and review source/API terms before enabling `--ack-source-terms`. Do not commit keys or raw datasets. Save JSON before refreshing.
 
 ## Video Links
-- Nontechnical demo: videos/demo.mp4
-- Technical walkthrough: videos/technical_walkthrough.mp4
+
+- [Project Demo (5:00)](videos/demo.mp4)
+- [Technical Walkthrough (9:51)](videos/technical_walkthrough.mp4)
 
 
 ## Evaluation
@@ -37,11 +38,11 @@ Open http://127.0.0.1:8502/. The recorded V4.9 pilot can be loaded without an AP
 Public-safe aggregate evaluation data are in `data/evaluation_summary.json`; additional evidence is retained locally pending permitted course-staff access. See [EXPERIMENTS.md](EXPERIMENTS.md) for controls, charts, failures and reproducibility; [TECHNICAL_OVERVIEW.md](docs/TECHNICAL_OVERVIEW.md) for architecture and references; [RUBRIC_EVIDENCE.md](docs/RUBRIC_EVIDENCE.md) for grading evidence.
 
 ## Architecture
-Source code is located in `src/plotforge/`; the root `plotforge` symlink preserves existing commands on macOS/Linux. See `docs/FINAL_LAYOUT.md`.
+Source code is located in `src/plotforge/`; the root `plotforge` symlink preserves existing commands on macOS/Linux.
 `catalog51` builds and filters a SQLite index; `app51` samples source sets and orchestrates generation; `recombine49` contains the earlier controlled pilot; `ensemble48` supplies diversity-aware selection; `app5` and `planning` supply the director, writer and structural validation workflow. Historical modules implement alternative retrieval, preference models and adapter training. They are research artifacts, not prerequisites for using the final generator beyond its imported dependencies.
 
 ## Individual Contributions
-Solo project. The student designed the filmmaking use case, proposed and challenged creative strategies, ran local/API/GPU experiments, supplied human judgments, and tested the integrated application. ChatGPT generated substantial implementation, test, analysis and documentation code. See [ATTRIBUTION.md](ATTRIBUTION.md) and verify the account before submitting. No claim that the student manually authored all code.
+Solo project. The student designed the filmmaking use case, proposed and challenged creative strategies, ran local/API/GPU experiments, supplied human judgments, and tested the integrated application. ChatGPT generated substantial implementation, test, analysis and documentation code. See [ATTRIBUTION.md](ATTRIBUTION.md). No claim that the student manually authored all code.
 
 ## Data and limitations
 The catalog combines the CMU Movie Summary Corpus and MovieLens 32M under their respective terms. Keep source data, derived datasets, model artifacts and private experiment exports out of public repositories until permissions and privacy are reviewed. The hosted profile does not include the full catalog. See [ATTRIBUTION.md](ATTRIBUTION.md), [SETUP.md](SETUP.md) and [LIMITATIONS.md](docs/LIMITATIONS.md).
