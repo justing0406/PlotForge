@@ -73,7 +73,7 @@ Student-run index: 17,153 matched, 16,788 indexed, 365 unrated excluded; strict 
 
 ![Live usage](docs/figures/v51_tokens.png)
 
-Evidence: `v51_live_session.json` and recomputed `v51_live_metrics.json`. This corrects earlier conversation totals of 18,943 tokens / 52.2s. Local test suite: 193 tests on reconstructed V5.1 (`docs/regression.txt`), using fixtures/mocked calls. One live session does not establish production reliability or creative effectiveness.
+Evidence: `v51_live_session.json` and recomputed `v51_live_metrics.json`. This corrects earlier conversation totals of 18,943 tokens / 52.2s. Local test suite: 193 tests on reconstructed V5.1, using fixtures/mocked calls. One live session does not establish production reliability or creative effectiveness.
 
 ## Evolution and design decisions
 V1–V2 explored baseline, search, causal planning and technique RAG; V3 tested learning preference rather than trusting a critic; V4 trained adapters and compared prompting/reasoning; V4.8 tested mixed pools; V4.8.1 identified convergence under free prompts; V4.9 produced an encouraging recombination signal; V5.1 integrated and scaled the source library with human selection. Historical alternatives are retained for reproducibility and explicitly not all used by the application. No further large rating study required for the course demo, but independent evaluators and a controlled V5.1 comparison would be needed for a generalization claim.
