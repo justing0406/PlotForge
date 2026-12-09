@@ -4,7 +4,7 @@
 1. Install Python 3.11 or verify your existing Python environment. On macOS, `cd` to the project root.
 2. `python3 -m venv .venv` and `source .venv/bin/activate` (reuse your existing venv if already configured).
 3. `python -m pip install -r requirements.txt`.
-4. `python -m unittest discover -s tests` (193 tests in the reconstructed V5.1 repository, before any additional local changes).
+4. `python -m unittest discover -s tests` (209 tests in the reconstructed V5.1 repository, before any additional local changes).
 5. Set `OPENAI_API_KEY` in your shell or environment secret manager for live calls; never paste the key into the README, Git, a browser prompt, or a recording. `PLOTFORGE_APP_MODEL` optionally sets a compatible model; historical snapshot availability can change.
 6. `python -m plotforge.app51 --port 8502 --max-calls 60` and open http://127.0.0.1:8502/. Stop other servers using the port. The recorded demo is free; live generation, embedding and revision spend credits.
 
