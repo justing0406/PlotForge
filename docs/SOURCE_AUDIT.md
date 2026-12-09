@@ -1,61 +1,21 @@
-# Source audit — reconstructed V5.1
+# Source attribution audit
 
-69 Python/browser/test source files audited; 51 lack an explicit AI attribution marker in the first 1,000 characters. 69 files exactly match a previously generated patch archive. Local changes on your Mac are not accessible here. `source_manifest.json` preserves byte hashes and matching patches.
+## Historical audit and remediation
 
-Run `python tools/audit_ai_attribution.py --apply-known` after reviewing the manifest: it adds markers only to byte-identical files with confirmed AI patch provenance. It does not edit unknown or modified files. Review `git diff` and handle remaining files manually. File line numbers may shift by one; function names in the evidence map remain stable.
+The original V5.1 audit identified 69 Python, browser and test source files matching earlier AI-generated patch archives. Of these, 51 lacked an explicit attribution marker within the first 1,000 characters. The student subsequently ran the attribution utility with `--apply-known` to add markers to confirmed files. The original [source manifest](source_manifest.json) is retained as historical provenance: its hashes describe files before remediation and source relocation, not current release hashes.
 
-## Missing explicit markers
-- `plotforge/trajectory.py`
-- `plotforge/generative43.py`
-- `plotforge/director412.py`
-- `plotforge/app51.py`
-- `plotforge/__init__.py`
-- `plotforge/cinematic421.py`
-- `plotforge/dpo44.py`
-- `plotforge/freedom481.py`
-- `plotforge/catalog51.py`
-- `plotforge/recombine49.py`
-- `plotforge/app5.py`
-- `plotforge/capability47.py`
-- `plotforge/cinematic44.py`
-- `plotforge/context45.py`
-- `plotforge/cinematic441.py`
-- `plotforge/preferences44.py`
-- `plotforge/generative44.py`
-- `plotforge/cinematic_dataset.py`
-- `plotforge/web51/app.js`
-- `plotforge/web51/style.css`
-- `plotforge/web51/index.html`
-- `plotforge/web5/app.js`
-- `plotforge/web5/style.css`
-- `plotforge/web5/index.html`
-- `tests/test_v441.py`
-- `tests/test_recombine49.py`
-- `tests/test_review_retry.py`
-- `tests/test_v44.py`
-- `tests/test_director412.py`
-- `tests/test_catalog51.py`
-- `tests/test_structural_study.py`
-- `tests/test_cinematic421.py`
-- `tests/test_trajectory.py`
-- `tests/test_filmstudy.py`
-- `tests/test_app51.py`
-- `tests/test_retrieval.py`
-- `tests/test_app5.py`
-- `tests/test_capability47.py`
-- `tests/test_quality.py`
-- `tests/test_director_recovery.py`
-- `tests/test_ensemble48.py`
-- `tests/test_multilevel.py`
-- `tests/test_context45.py`
-- `tests/test_quality_study.py`
-- `tests/test_generative43.py`
-- `tests/test_preferences.py`
-- `tests/test_learned_engine.py`
-- `tests/test_freedom481.py`
-- `tests/test_core.py`
-- `tests/test_director.py`
-- `tests/test_cinematic_dataset.py`
+## Final release check
 
-## No exact patch match (review manually)
+The updated public-release ZIP was extracted, and the compatibility symlink `plotforge -> src/plotforge` was restored as recorded in Git. The following read-only audit was run from the extracted repository root:
 
+```bash
+python tools/audit_ai_attribution.py
+```
+
+Result: exit code 0, no output (no missing markers reported). The release contains 83 Python, JavaScript, HTML and CSS files across `src/plotforge/`, `tests/` and `tools/`. The audit checks the first 1,000 characters of each supported file for an explicit AI-related marker (`AI-generated`, `AI-assisted`, `AI-authored` or `ChatGPT`). This is a marker-presence check, not proof of independent authorship, exhaustive attribution accuracy or compliance with every course rule.
+
+## Current layout and attribution
+
+Source lives under `src/plotforge/`; the root symlink preserves existing launch commands. Historical versions and tests are retained for research evidence. [ATTRIBUTION.md](../ATTRIBUTION.md) describes the extent of ChatGPT-generated code, collaborative design, student-directed experimentation and human evaluation. Dataset and model provenance and restrictions are documented there and in [SETUP.md](../SETUP.md).
+
+To repeat the marker audit, run the read-only command above from a clone. Review any reported files manually. Do not blindly apply historical hash-based remediation to modified source files. The original manifest is retained for provenance, not presented as a current checksum list.
